@@ -1,0 +1,10 @@
+streamlit
+pandas
+openpyxl
+python-docx
+pdfplumber
+plotly
+faker
+transformers>=4.40.0
+torch
+groq
